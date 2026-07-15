@@ -1,0 +1,6 @@
+{
+  "name": "AI Cyber & Transaction Dashboard",
+  "description": "An AI-Driven Cybersecurity & Transaction Correlation Dashboard featuring interactive anomaly detection and Quantum HNDL analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
